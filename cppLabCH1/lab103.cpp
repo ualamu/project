@@ -3,7 +3,7 @@ using namespace std;
 
 //Scan the array once and track the biggest and smallest value!
 int main(){
-    int arr[5]={20,-30,40,50,60};
+    int arr[5]={20,-10,40,50,60};
     int big= arr[0];
     int small=arr[0];
     int largestIndex=0;
